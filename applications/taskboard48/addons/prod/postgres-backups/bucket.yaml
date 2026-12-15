@@ -1,0 +1,25 @@
+apiVersion: seaweed.seaweedfs.com/v1
+kind: Bucket
+metadata:
+  name: taskboard48-postgres-backups
+  labels:
+    app.kubernetes.io/name: postgres-backups
+    app.kubernetes.io/part-of: taskboard48
+    app.kubernetes.io/managed-by: gitops-app
+  annotations:
+    argocd.argoproj.io/sync-options: Delete=false
+spec:
+  name: taskboard48-postgres-backups
+  clusterRef:
+    name: taskboard48-postgres-backups
+  reclaimPolicy: Retain
+  versioning: Suspended
+  owner: taskboard48-postgres-backups
+  access:
+  - user: taskboard48-postgres-backups
+    actions:
+    - Read
+    - Write
+    - List
+    - Tagging
+  adoptExisting: true
