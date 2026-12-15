@@ -1,0 +1,9 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+- deployment.yaml
+- httproute.yaml
+- service.yaml
+images:
+- name: ghcr.io/ika100-demo/taskboard48-api
+  newTag: sha-3f14b91e478c8b4229b6e78b808e16a5f5de8132
