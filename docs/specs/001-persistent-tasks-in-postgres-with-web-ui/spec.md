@@ -1,7 +1,7 @@
 ---
 spec_id: 001-persistent-tasks-in-postgres-with-web-ui
 title: Persistent tasks in Postgres with web UI
-status: draft
+status: approved
 priority: P1
 shape: gitops-app
 ---
@@ -68,3 +68,4 @@ None.
 
 - 2026-12-15 created
 - 2026-12-15 priority P1 proposed: P1: normal bug or feature
+- 2026-12-15 approved
