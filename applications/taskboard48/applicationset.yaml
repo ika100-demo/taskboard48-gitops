@@ -66,7 +66,9 @@ metadata:
 spec:
   generators:
   - list:
-      elements: []
+      elements:
+      - name: taskboard48-api
+      - name: taskboard48-web
   template:
     metadata:
       name: '{{name}}-prod'
