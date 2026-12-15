@@ -105,3 +105,11 @@ resources:
       prod:
         replicas: 3
         storage: 20Gi
+        backup:
+          to: postgres-backups
+          schedule: "0 3 * * *"
+          retention: 30d
+  postgres-backups:
+    type: bucket
+    storage: 10Gi
+    versioning: false
